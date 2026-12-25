@@ -8,8 +8,8 @@
     unn: '7041225546',
     vat: '312438863300003',
     certNo: '2026004457',
-    certUrl: '/assets/aistudio/2026004457_7041225546_______________9e4d1e63.pdf',
-    etsUrl: '/assets/aistudio/__________________461fc66b.pdf',
+    certUrl: './ﺷﻬﺎﺩﺓ ﺗﺼﻨﻴﻒ ﺍﻟﻤﻨﺸﺄﺕ.pdf',
+    etsUrl: './شهادة سابقة اعمال.pdf',
     profileUrl: '/assets/aistudio/________________________________________d7948d54.pdf',
     name: { ar: 'شركة بيت الوطن الحديث للمقاولات', en: 'Modern Home Contracting Company' },
     address: {
