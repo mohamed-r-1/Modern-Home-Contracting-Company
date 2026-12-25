@@ -1,7 +1,7 @@
 (function () {
   const INFO = {
-    domain: 'https://modernhome-sa.com',
-    domainDisplay: 'modernhome-sa.com',
+    domain: 'https://mohamed-r-1.github.io/Modern-Home-Contracting-Company/',
+    domainDisplay: 'mohamed-r-1.github.io/Modern-Home-Contracting-Company',
     waNumber: '966506443726',
     email: 'modernhome437@gmail.com',
     cr: '1131341841',
